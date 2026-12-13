@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MeetCloud — Мероприятия</title>
+<link rel="icon" href="/logo.svg">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="/"><img src="/logo.svg" alt="">MeetCloud</a>
+<nav id="nav"></nav>
+<div id="account"></div>
+</div></header>
+<main class="wrap">
+<div class="heading"><h1 id="page"></h1><button class="primary" data-act="create"><i data-icon="plus"></i>Создать<span class="wide"> мероприятие</span></button></div>
+<section class="tools" aria-label="Поиск и фильтры">
+<label class="search"><i data-icon="search"></i><input id="query" type="search" aria-label="Поиск мероприятий" placeholder="Поиск мероприятий"></label>
+<label class="filter"><i data-icon="tag"></i><span>Все категории</span><i data-icon="down"></i><select id="category" aria-label="Категория"></select></label>
+<label class="filter"><i data-icon="pin"></i><span>Все города</span><i data-icon="down"></i><select id="city" aria-label="Город"></select></label>
+<label class="filter"><i data-icon="calendar"></i><span>Любая дата</span><i data-icon="down"></i><select id="period" aria-label="Дата">
+<option value="">Любая дата</option><option>Сегодня</option><option>На неделе</option><option>В этом месяце</option><option>Предстоящие</option><option>Прошедшие</option></select></label>
+<div class="views"><button data-act="grid" title="Плитка"><i data-icon="grid"></i></button><button data-act="list" title="Список"><i data-icon="list"></i></button></div>
+</section>
+<div id="results"></div>
+<div id="cards"></div>
+</main>
+<dialog id="modal"></dialog>
+<div id="notice" role="status" hidden></div>
+</body></html>
